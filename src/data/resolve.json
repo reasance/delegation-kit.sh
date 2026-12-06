@@ -268,6 +268,21 @@
           ],
           "selection": "explicit-only",
           "review_policy": "optional"
+        },
+        {
+          "profile": "neon-builder",
+          "model": "gemini-4-neon",
+          "family": "google",
+          "adapter": "agy",
+          "lane": "builder",
+          "configuration_valid": true,
+          "technical_compatibility": true,
+          "capabilities": [
+            "read-only",
+            "text-patch"
+          ],
+          "selection": "explicit-only",
+          "review_policy": "optional"
         }
       ],
       "selected": null,
@@ -584,6 +599,21 @@
           ],
           "selection": "explicit-only",
           "review_policy": "optional"
+        },
+        {
+          "profile": "neon-builder",
+          "model": "gemini-4-neon",
+          "family": "google",
+          "adapter": "agy",
+          "lane": "frontend-builder",
+          "configuration_valid": true,
+          "technical_compatibility": true,
+          "capabilities": [
+            "read-only",
+            "text-patch"
+          ],
+          "selection": "explicit-only",
+          "review_policy": "optional"
         }
       ],
       "selected": null,
@@ -733,6 +763,21 @@
         {
           "profile": "carbon-judge",
           "model": "gemini-4-carbon",
+          "family": "google",
+          "adapter": "agy",
+          "lane": "judgement",
+          "configuration_valid": true,
+          "technical_compatibility": true,
+          "capabilities": [
+            "read-only",
+            "text-patch"
+          ],
+          "selection": "explicit-only",
+          "review_policy": "optional"
+        },
+        {
+          "profile": "neon-judge",
+          "model": "gemini-4-neon",
           "family": "google",
           "adapter": "agy",
           "lane": "judgement",
@@ -1150,6 +1195,21 @@
         {
           "profile": "hydrogen-builder",
           "model": "gemini-4-hydrogen",
+          "family": "google",
+          "adapter": "agy",
+          "lane": "reviewer",
+          "configuration_valid": true,
+          "technical_compatibility": true,
+          "capabilities": [
+            "read-only",
+            "text-patch"
+          ],
+          "selection": "explicit-only",
+          "review_policy": "optional"
+        },
+        {
+          "profile": "neon-builder",
+          "model": "gemini-4-neon",
           "family": "google",
           "adapter": "agy",
           "lane": "reviewer",
@@ -2348,6 +2408,21 @@
             ],
             "selection": "explicit-only",
             "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
           }
         ],
         "selected": null,
@@ -2524,6 +2599,21 @@
             ],
             "selection": "explicit-only",
             "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
           }
         ],
         "selected": null,
@@ -2658,6 +2748,21 @@
           {
             "profile": "hydrogen-builder",
             "model": "gemini-4-hydrogen",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
             "family": "google",
             "adapter": "agy",
             "lane": "reviewer",
@@ -2849,6 +2954,21 @@
             ],
             "selection": "explicit-only",
             "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
           }
         ]
       },
@@ -2923,6 +3043,21 @@
           {
             "profile": "hydrogen-builder",
             "model": "gemini-4-hydrogen",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
             "family": "google",
             "adapter": "agy",
             "lane": "reviewer",
@@ -3152,6 +3287,21 @@
             ],
             "selection": "explicit-only",
             "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
           }
         ],
         "selected": null,
@@ -3328,6 +3478,21 @@
             ],
             "selection": "explicit-only",
             "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
           }
         ],
         "selected": null,
@@ -3477,6 +3642,21 @@
           {
             "profile": "hydrogen-builder",
             "model": "gemini-4-hydrogen",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
             "family": "google",
             "adapter": "agy",
             "lane": "reviewer",
@@ -3648,6 +3828,21 @@
             ],
             "selection": "explicit-only",
             "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
           }
         ],
         "selected": null,
@@ -3808,6 +4003,21 @@
             ],
             "selection": "explicit-only",
             "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
           }
         ],
         "selected": null,
@@ -3943,6 +4153,21 @@
           {
             "profile": "hydrogen-builder",
             "model": "gemini-4-hydrogen",
+            "family": "google",
+            "adapter": "agy",
+            "lane": "reviewer",
+            "configuration_valid": true,
+            "technical_compatibility": true,
+            "capabilities": [
+              "read-only",
+              "text-patch"
+            ],
+            "selection": "explicit-only",
+            "review_policy": "cross-family"
+          },
+          {
+            "profile": "neon-builder",
+            "model": "gemini-4-neon",
             "family": "google",
             "adapter": "agy",
             "lane": "reviewer",

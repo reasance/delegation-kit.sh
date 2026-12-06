@@ -1,12 +1,12 @@
 {
-  "version": "0.38.0",
-  "releaseTag": "delegation-kit--v0.38.0",
-  "releaseUrl": "https://github.com/reasance/delegation-kit/releases/tag/delegation-kit--v0.38.0",
-  "releaseDate": "2026-11-16",
+  "version": "0.39.0",
+  "releaseTag": "delegation-kit--v0.39.0",
+  "releaseUrl": "https://github.com/reasance/delegation-kit/releases/tag/delegation-kit--v0.39.0",
+  "releaseDate": "2026-12-06",
   "schemaVersion": 3,
   "reviewPolicy": "optional",
-  "profiles": 37,
-  "laneRows": 99,
+  "profiles": 39,
+  "laneRows": 103,
   "lanes": [
     "builder",
     "clerk",
@@ -529,7 +529,31 @@
       "parameters": {
         "effort": "high"
       }
+    },
+    "neon-builder": {
+      "adapter": "agy",
+      "model": "gemini-4-neon",
+      "family": "google",
+      "roles": [
+        "builder",
+        "frontend-builder",
+        "reviewer"
+      ],
+      "parameters": {
+        "effort": "high"
+      }
+    },
+    "neon-judge": {
+      "adapter": "agy",
+      "model": "gemini-4-neon",
+      "family": "google",
+      "roles": [
+        "judgement"
+      ],
+      "parameters": {
+        "effort": "xhigh"
+      }
     }
   },
-  "syncedAt": "2026-11-16"
+  "syncedAt": "2026-12-06"
 }
