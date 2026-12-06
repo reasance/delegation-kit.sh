@@ -1,13 +1,13 @@
 {
-  "catalogVersion": "2026-11-16",
+  "catalogVersion": "2026-11-25",
   "tiering": {
     "rule": "index-bands-v1",
     "frontier_within": 8,
     "mid_within": 20,
-    "index_version": "5.0.1",
-    "top_index": 64.6,
+    "index_version": "5.0.2",
+    "top_index": 64.8,
     "source": "artificialanalysis",
-    "date": "2026-11-16",
+    "date": "2026-11-25",
     "attribution": "https://artificialanalysis.ai/"
   },
   "models": [
@@ -15,38 +15,77 @@
       "id": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
       "tier": "frontier",
-      "index": 64.6,
+      "index": 64.8,
       "variant": "max",
       "variants": {
-        "max": 64.6,
+        "max": 64.8,
         "xhigh": 62.2,
-        "high": 61.8,
-        "medium": 56.4,
+        "high": 61.9,
+        "medium": 56.3,
         "low": 53.9
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 8,
         "out": 40
       }
     },
     {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "tier": "frontier",
+      "index": 62.2,
+      "variant": "max",
+      "variants": {
+        "max": 62.2,
+        "xhigh": 61.8,
+        "high": 60.3,
+        "medium": 57,
+        "low": 45.7
+      },
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
+      "price": {
+        "in": 8,
+        "out": 40
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "tier": "frontier",
+      "index": 61.5,
+      "variant": "xhigh",
+      "variants": {
+        "xhigh": 61.5,
+        "high": 59.8,
+        "medium": 54.9,
+        "low": 44.1
+      },
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
+      "price": {
+        "in": 3,
+        "out": 15
+      }
+    },
+    {
       "id": "gemini-4-carbon",
       "name": "Gemini 4 Carbon",
       "tier": "frontier",
-      "index": 60,
+      "index": 60.1,
       "variant": "high",
       "variants": {
-        "high": 60,
-        "medium": 58.3,
+        "high": 60.1,
+        "medium": 58.4,
         "low": 54.2
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
-        "in": 2,
-        "out": 10
+        "in": 4,
+        "out": 20
       }
     },
     {
@@ -57,16 +96,36 @@
       "variant": "max",
       "variants": {
         "max": 59.1,
-        "xhigh": 57.4,
+        "xhigh": 57.5,
         "high": 51.8,
-        "medium": 48.2,
+        "medium": 48.3,
         "low": 34.8
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 4,
         "out": 20
+      }
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "tier": "frontier",
+      "index": 57.3,
+      "variant": "max",
+      "variants": {
+        "max": 57.3,
+        "xhigh": 55.6,
+        "high": 54.8,
+        "medium": 52.4,
+        "low": 40.6
+      },
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
+      "price": {
+        "in": 2,
+        "out": 10
       }
     },
     {
@@ -77,53 +136,53 @@
       "variant": "max",
       "variants": {
         "max": 56.9,
-        "xhigh": 55.3,
-        "high": 54.8,
-        "medium": 51.6,
-        "low": 43.3
+        "xhigh": 55.4,
+        "high": 54.9,
+        "medium": 51.7,
+        "low": 43.5
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 10,
         "out": 50
       }
     },
     {
-      "id": "gpt-6.1-sol",
-      "name": "GPT-6.1 Sol",
+      "id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
       "tier": "mid",
-      "index": 54.6,
+      "index": 54.7,
       "variant": "max",
       "variants": {
-        "max": 54.6,
-        "xhigh": 52.5,
-        "high": 50.3,
-        "medium": 46.3,
-        "low": 34.8
+        "max": 54.7,
+        "xhigh": 49.9,
+        "high": 41.5,
+        "medium": 30.9,
+        "low": 25.6
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 2,
         "out": 10
       }
     },
     {
-      "id": "claude-sonnet-5-5",
-      "name": "Claude Sonnet 5.5",
+      "id": "gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
       "tier": "mid",
-      "index": 54.5,
+      "index": 54.7,
       "variant": "max",
       "variants": {
-        "max": 54.5,
-        "xhigh": 49.9,
-        "high": 41.5,
-        "medium": 30.8,
-        "low": 25.6
+        "max": 54.7,
+        "xhigh": 52.4,
+        "high": 50.3,
+        "medium": 46.3,
+        "low": 34.8
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 2,
         "out": 10
@@ -133,16 +192,16 @@
       "id": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
       "tier": "mid",
-      "index": 53.9,
+      "index": 54.1,
       "variant": "xhigh",
       "variants": {
-        "xhigh": 53.9,
-        "high": 50.8,
-        "medium": 41.2,
+        "xhigh": 54.1,
+        "high": 51,
+        "medium": 41.1,
         "low": 26.9
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 1.5,
         "out": 7.5
@@ -152,18 +211,18 @@
       "id": "gpt-6.1-terra",
       "name": "GPT-6.1 Terra",
       "tier": "mid",
-      "index": 51.3,
+      "index": 51.4,
       "variant": "max",
       "variants": {
-        "max": 51.3,
+        "max": 51.4,
         "xhigh": 45.3,
-        "high": 42.4,
-        "medium": 38.2,
+        "high": 42.5,
+        "medium": 38.1,
         "low": 29.4,
         "non-reasoning": 30.5
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 1,
         "out": 5
@@ -173,31 +232,18 @@
       "id": "gemini-4-argon",
       "name": "Gemini 4 Argon",
       "tier": "mid",
-      "index": 50.4,
+      "index": 50.5,
       "variant": "high",
       "variants": {
-        "high": 50.4,
-        "medium": 47.6
+        "high": 50.5,
+        "medium": 47.7
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
-        "in": 2,
-        "out": 10
+        "in": 4,
+        "out": 20
       }
-    },
-    {
-      "id": "muse-wonder-full-1.0",
-      "name": "Muse Wonder Full",
-      "tier": "mid",
-      "index": 50.1,
-      "variant": "max",
-      "variants": {
-        "max": 50.1
-      },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
-      "price": null
     },
     {
       "id": "claude-fable-5-1",
@@ -206,30 +252,43 @@
       "index": 50,
       "variant": "xhigh",
       "variants": {
-        "max": 49.2,
+        "max": 49.3,
         "xhigh": 50,
         "high": 47.2,
         "medium": 43.2,
         "low": 38.7
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 10,
         "out": 50
       }
     },
     {
+      "id": "muse-wonder-full-1.0",
+      "name": "Muse Wonder Full",
+      "tier": "mid",
+      "index": 49.9,
+      "variant": "max",
+      "variants": {
+        "max": 49.9
+      },
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
+      "price": null
+    },
+    {
       "id": "kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "tier": "mid",
-      "index": 46.5,
+      "index": 46.6,
       "variant": "default",
       "variants": {
-        "default": 46.5
+        "default": 46.6
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 2,
         "out": 10
@@ -239,14 +298,14 @@
       "id": "muse-wonder-1.0",
       "name": "Muse Wonder",
       "tier": "small",
-      "index": 43.6,
+      "index": 43.7,
       "variant": "max",
       "variants": {
-        "max": 43.6,
+        "max": 43.7,
         "high": 40.5
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 4,
         "out": 20
@@ -256,13 +315,13 @@
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "tier": "small",
-      "index": 42.9,
+      "index": 42.8,
       "variant": "default",
       "variants": {
-        "default": 42.9
+        "default": 42.8
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 1.5,
         "out": 4.5
@@ -277,8 +336,8 @@
       "variants": {
         "max": 36.6
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 1.25,
         "out": 4.25
@@ -293,12 +352,12 @@
       "variants": {
         "max": 36.5,
         "xhigh": 34.6,
-        "high": 29.9,
+        "high": 30,
         "medium": 24.6,
         "low": 18.6
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.1,
         "out": 0.5
@@ -308,15 +367,15 @@
       "id": "grok-4.7",
       "name": "Grok 4.7",
       "tier": "small",
-      "index": 35.5,
+      "index": 35.4,
       "variant": "xhigh",
       "variants": {
-        "xhigh": 35.5,
+        "xhigh": 35.4,
         "high": 35.2,
         "low": 31.1
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 2,
         "out": 6
@@ -331,8 +390,8 @@
       "variants": {
         "default": 33.7
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 2,
         "out": 6
@@ -342,15 +401,15 @@
       "id": "deepseek-flash",
       "name": "DeepSeek V4.1 Flash 1017",
       "tier": "small",
-      "index": 32.6,
+      "index": 32.4,
       "variant": "max",
       "variants": {
-        "max": 32.6,
-        "high": 28.6,
+        "max": 32.4,
+        "high": 28.7,
         "non-reasoning": 18.5
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.3,
         "out": 1.2
@@ -360,14 +419,14 @@
       "id": "glm-5.3",
       "name": "GLM-5.3",
       "tier": "small",
-      "index": 31.7,
+      "index": 31.6,
       "variant": "max",
       "variants": {
-        "max": 31.7,
+        "max": 31.6,
         "low": 23.1
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 1.4,
         "out": 4.4
@@ -377,15 +436,15 @@
       "id": "gemini-3.8-flash",
       "name": "Gemini 3.8 Flash",
       "tier": "small",
-      "index": 30.8,
+      "index": 30.7,
       "variant": "high",
       "variants": {
-        "high": 30.8,
+        "high": 30.7,
         "medium": 30.1,
         "low": 22.5
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.75,
         "out": 3.75
@@ -400,8 +459,8 @@
       "variants": {
         "default": 29.1
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.15,
         "out": 0.6
@@ -416,13 +475,13 @@
       "variants": {
         "max": 27.9,
         "xhigh": 23.5,
-        "high": 21.4,
+        "high": 21.5,
         "medium": 18.5,
         "low": 9.7,
         "non-reasoning": 9.4
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.1,
         "out": 0.5
@@ -432,13 +491,13 @@
       "id": "glm-5.3-flash",
       "name": "GLM-5.3-Flash",
       "tier": "small",
-      "index": 27.8,
-      "variant": "default",
+      "index": 27.7,
+      "variant": "max",
       "variants": {
-        "default": 27.8
+        "max": 27.7
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.15,
         "out": 0.5
@@ -454,8 +513,8 @@
         "high": 26.1,
         "medium": 23.1
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 1.36,
         "out": 4.18
@@ -472,8 +531,8 @@
         "high": 20.8,
         "non-reasoning": 12.6
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 1.32,
         "out": 3.96
@@ -488,8 +547,8 @@
       "variants": {
         "default": 4.6
       },
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 1.5,
         "out": 7.5
@@ -502,8 +561,8 @@
       "index": null,
       "variant": null,
       "variants": {},
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.15,
         "out": 0.6
@@ -516,8 +575,8 @@
       "index": null,
       "variant": null,
       "variants": {},
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.1,
         "out": 0.2
@@ -530,8 +589,8 @@
       "index": null,
       "variant": null,
       "variants": {},
-      "indexVersion": "5.0.1",
-      "source": "artificialanalysis:2026-11-16",
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-11-25",
       "price": {
         "in": 0.15,
         "out": 0.47
