@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "2026-11-25",
+  "catalogVersion": "2026-12-07",
   "tiering": {
     "rule": "index-bands-v1",
     "frontier_within": 8,
@@ -7,7 +7,7 @@
     "index_version": "5.0.2",
     "top_index": 64.8,
     "source": "artificialanalysis",
-    "date": "2026-11-25",
+    "date": "2026-12-07",
     "attribution": "https://artificialanalysis.ai/"
   },
   "models": [
@@ -279,6 +279,22 @@
       "price": null
     },
     {
+      "id": "minimax-m4",
+      "name": "MiniMax-M4",
+      "tier": "mid",
+      "index": 47,
+      "variant": "default",
+      "variants": {
+        "default": 47
+      },
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-12-07",
+      "price": {
+        "in": 0.8,
+        "out": 3.1
+      }
+    },
+    {
       "id": "kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "tier": "mid",
@@ -325,6 +341,22 @@
       "price": {
         "in": 1.5,
         "out": 4.5
+      }
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "tier": "small",
+      "index": 42,
+      "variant": "max",
+      "variants": {
+        "max": 42
+      },
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-12-07",
+      "price": {
+        "in": 1.4,
+        "out": 4.4
       }
     },
     {
@@ -518,6 +550,22 @@
       "price": {
         "in": 1.36,
         "out": 4.18
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "tier": "small",
+      "index": 25,
+      "variant": "xhigh",
+      "variants": {
+        "xhigh": 25
+      },
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-12-07",
+      "price": {
+        "in": 0.06,
+        "out": 0.36
       }
     },
     {

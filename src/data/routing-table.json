@@ -1496,6 +1496,50 @@
       ],
       "selection": "explicit-only",
       "review_policy": "optional"
+    },
+    {
+      "profile": "glm54-max",
+      "model": "glm-5.4",
+      "family": "zai",
+      "adapter": "claude-zai",
+      "lane": "builder",
+      "configuration_valid": true,
+      "technical_compatibility": true,
+      "capabilities": [
+        "native-tool-policy"
+      ],
+      "selection": "explicit-only",
+      "review_policy": "optional"
+    },
+    {
+      "profile": "minimax-m4",
+      "model": "MiniMax-M4",
+      "family": "minimax",
+      "adapter": "openai-compatible",
+      "lane": "builder",
+      "configuration_valid": true,
+      "technical_compatibility": true,
+      "capabilities": [
+        "read-only",
+        "text-patch"
+      ],
+      "selection": "explicit-only",
+      "review_policy": "optional"
+    },
+    {
+      "profile": "qwen4-35b-a3b",
+      "model": "qwen4-35b-a3b",
+      "family": "alibaba",
+      "adapter": "openai-compatible",
+      "lane": "builder",
+      "configuration_valid": true,
+      "technical_compatibility": true,
+      "capabilities": [
+        "read-only",
+        "text-patch"
+      ],
+      "selection": "explicit-only",
+      "review_policy": "optional"
     }
   ]
 }
