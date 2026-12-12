@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "2026-12-07",
+  "catalogVersion": "2026-12-12",
   "tiering": {
     "rule": "index-bands-v1",
     "frontier_within": 8,
@@ -7,7 +7,7 @@
     "index_version": "5.0.2",
     "top_index": 64.8,
     "source": "artificialanalysis",
-    "date": "2026-12-07",
+    "date": "2026-12-12",
     "attribution": "https://artificialanalysis.ai/"
   },
   "models": [
@@ -26,6 +26,26 @@
       },
       "indexVersion": "5.0.2",
       "source": "artificialanalysis:2026-11-25",
+      "price": {
+        "in": 8,
+        "out": 40
+      }
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "tier": "frontier",
+      "index": 64,
+      "variant": "max",
+      "variants": {
+        "max": 64,
+        "xhigh": 62,
+        "high": 61,
+        "medium": 57,
+        "low": 43
+      },
+      "indexVersion": "5.0.2",
+      "source": "artificialanalysis:2026-12-12",
       "price": {
         "in": 8,
         "out": 40

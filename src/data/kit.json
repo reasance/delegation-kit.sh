@@ -1,8 +1,8 @@
 {
-  "version": "0.40.0",
-  "releaseTag": "delegation-kit--v0.40.0",
-  "releaseUrl": "https://github.com/reasance/delegation-kit/releases/tag/delegation-kit--v0.40.0",
-  "releaseDate": "2026-12-07",
+  "version": "0.41.0",
+  "releaseTag": "delegation-kit--v0.41.0",
+  "releaseUrl": "https://github.com/reasance/delegation-kit/releases/tag/delegation-kit--v0.41.0",
+  "releaseDate": "2026-12-12",
   "schemaVersion": 3,
   "reviewPolicy": "optional",
   "profiles": 42,
@@ -89,7 +89,7 @@
     },
     "astra-reviewer": {
       "adapter": "codex",
-      "model": "gpt-6-astra",
+      "model": "gpt-6.3-astra",
       "family": "openai-gpt6",
       "roles": [
         "material-review",
@@ -102,7 +102,7 @@
     },
     "astra-judge": {
       "adapter": "codex",
-      "model": "gpt-6-astra",
+      "model": "gpt-6.3-astra",
       "family": "openai-gpt6",
       "roles": [
         "judgement"
@@ -591,5 +591,5 @@
       "context": 1000000
     }
   },
-  "syncedAt": "2026-12-07"
+  "syncedAt": "2026-12-12"
 }
